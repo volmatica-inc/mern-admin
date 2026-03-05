@@ -2,14 +2,6 @@
 
 ![Modern Full Stack Admin Dashboard using MERN](/.github/images/img_main.png "Modern Full Stack Admin Dashboard using MERN")
 
-[![Ask Me Anything!](https://img.shields.io/badge/Ask%20me-anything-1abc9c.svg)](https://github.com/sanidhyy "Ask Me Anything!")
-[![GitHub license](https://img.shields.io/github/license/sanidhyy/mern-admin)](https://github.com/sanidhyy/mern-admin/blob/main/LICENSE.md "GitHub license")
-[![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/sanidhyy/mern-admin/commits/main "Maintenance")
-[![GitHub branches](https://badgen.net/github/branches/sanidhyy/mern-admin)](https://github.com/sanidhyy/mern-admin/branches "GitHub branches")
-[![Github commits](https://badgen.net/github/commits/sanidhyy/mern-admin/main)](https://github.com/sanidhyy/mern-admin/commits "Github commits")
-[![Netlify Status](https://api.netlify.com/api/v1/badges/2fb5c7dc-fa84-425f-9432-d5844a67f291/deploy-status)](https://mern-admin.netlify.app/ "Netlify Status")
-[![GitHub issues](https://img.shields.io/github/issues/sanidhyy/mern-admin)](https://github.com/sanidhyy/mern-admin/issues "GitHub issues")
-[![GitHub pull requests](https://img.shields.io/github/issues-pr/sanidhyy/mern-admin)](https://github.com/sanidhyy/mern-admin/pulls "GitHub pull requests")
 
 ## ⚠️ Before you start
 
@@ -95,18 +87,6 @@ PORT=5001
 
 [![Stats for this App](/.github/images/stats.svg)](https://pagespeed.web.dev/ "Stats for this App")
 
-## :raised_hands: Contribute
-
-You might encounter some bugs while using this app. You are more than welcome to contribute. Just submit changes via pull request and I will review them before merging. Make sure you follow community guidelines.
-
-## Buy Me a Coffee 🍺
-
-[<img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" width="200" />](https://www.buymeacoffee.com/sanidhy "Buy me a Coffee")
-
-## :rocket: Follow Me
-
-[![GitHub followers](https://img.shields.io/github/followers/sanidhyy?style=social&label=Follow&maxAge=2592000)](https://github.com/sanidhyy "Follow Me")
-[![Twitter](https://img.shields.io/twitter/url?style=social&url=https%3A%2F%2Fx.com%2F_sanidhyy)](https://x.com/intent/tweet?text=Wow:&url=https%3A%2F%2Fgithub.com%2Fsanidhyy%2Fmedical-chat-app "Tweet")
 
 ## :star: Give A Star
 
